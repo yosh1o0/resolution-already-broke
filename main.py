@@ -8,18 +8,18 @@ Draft candidates:
 The first candidate has the cleanest setup, but the alarm giving up is a
 familiar, gentle ending.
 
-Revision: the final line keeps the snooze resolution, dates the collapse
-to January 2nd for instant relatability, and escalates the ending into
-legal absurdity — the phone filing for a restraining order — so the
-punchline is bigger than the setup and lands in the back half.
+Revision: the final line keeps the snooze resolution, pins the collapse
+to 7:40 on January 2nd after nine snoozes for instant relatability,
+and escalates the ending into legal absurdity — the phone drafting a
+restraining order — so the punchline lands in the back half.
 """
 
 import os
 from pathlib import Path
 
 LINE = (
-    "I resolved to stop snoozing my alarm, then snoozed it so hard on "
-    "January 2nd that my phone filed for a restraining order."
+    "I resolved to stop snoozing my alarm; by 7:40 on January 2nd I'd "
+    "hit snooze nine times and my phone was drafting a restraining order."
 )
 
 
